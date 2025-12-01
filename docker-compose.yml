@@ -1,0 +1,7 @@
+services:
+  chroma:
+    image: chromadb/chroma:latest
+    environment:
+      CHROMA_DISABLE_EMBEDDING: "true"
+    ports:
+      - 8000:8000
